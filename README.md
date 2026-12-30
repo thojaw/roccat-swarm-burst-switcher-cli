@@ -15,6 +15,13 @@ predictable alternative to the automatic profile switching in ROCCAT Swarm.
 2 Gaming
 ```
 
+## Installation
+
+Download `burstprofile.exe` from the [latest release](https://github.com/thojaw/roccat-swarm-burst-switcher-cli/releases/latest)
+and put it in any folder in your `PATH`.
+
+The executable is not code-signed, so Windows SmartScreen may show a warning.
+
 ## Usage
 
 | Command | Effect |
@@ -50,7 +57,7 @@ With a current [.NET SDK](https://dotnet.microsoft.com/download):
 dotnet build -c Release
 ```
 
-The result is `bin\Release\net48\burstprofile.exe`. Copy it to any folder in your `PATH`.
+The result is `bin\Release\net48\burstprofile.exe`.
 
 ## How it works
 
