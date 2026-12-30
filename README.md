@@ -41,6 +41,12 @@ start /wait "" "C:\Games\Game.exe"
 burstprofile desktop
 ```
 
+### Shortcuts
+
+Create a shortcut with a target like `C:\Tools\burstprofile.exe gaming` to switch with a double-click or a hotkey.
+On Windows 11 24H2 or later, no console window appears. This also means that errors are not visible,
+so try the command in a terminal first.
+
 ## Requirements
 
 - Windows with .NET Framework 4.8 (included in Windows 11)
